@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+.section {
+    background-color: whitesmoke;
+    padding: 20px;
+    margin-bottom: 20px;
+    border: 1px solid silver;
+}
+
+h3 {
+    color: brown;
+    border-left: 5px solid orange;
+    padding-left: 8px;
+    margin-top: 0;
+}
+
+.font-container {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+    margin-bottom: 25px;
+}
+
+.font-box {
+    background-color: wheat;
+    padding: 15px;
+    width: 160px;
+}
+
+.font-box p.code {
+    font-size: 11px;
+    color: gray;
+    margin: 0 0 10px 0;
+    font-family: monospace;
+}
+
+.font-box p.text {
+    margin: 0;
+    font-size: 16px;
+    color: black;
+}
+
+.f1 { font-family: "Times New Roman", Times, serif; }
+.f2 { font-family: Arial, Helvetica, sans-serif; }
+.f3 { font-family: "Courier New", Courier, monospace; }
+.f4 { font-family: Impact, sans-serif; }
+
+.font-demo {
+    color: black;
+    line-height: 1.8;
+}
+
+.p-normal { font-style: normal; }
+.p-italic { font-style: italic; }
+.p-bold { font-weight: bold; }
+.p-variant { font-variant: small-caps; }
+
+.menu-item {
+    display: flex;
+    align-items: center;
+    width: 350px;
+    padding: 10px 0;
+    border-bottom: 1px dotted gray;
+}
+
+.menu-icon {
+    font-size: 18px;
+    margin-right: 10px;
+}
+
+.menu-name {
+    flex: 1;
+    color: black;
+}
+
+.menu-price {
+    color: orange;
+    font-weight: bold;
+}
+
+.contact-list {
+    margin-bottom: 20px;
+}
+
+.contact-item {
+    display: flex;
+    align-items: center;
+    margin-bottom: 10px;
+    color: black;
+}
+
+.contact-icon {
+    color: orange;
+    margin-right: 10px;
+}
+
+.social-icons {
+    display: flex;
+    gap: 10px;
+}
+
+.social-btn {
+    width: 35px;
+    height: 35px;
+    background-color: brown;
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    font-size: 14px;
+}
+</style>
+</head>
+<body>
+
+<div class="section">
+    <h3>Part 1 — Font Families</h3>
+
+    <div class="font-container">
+        <div class="font-box">
+            <p class="code">"Times New Roman", serif</p>
+            <p class="text f1">Fresh coffee every morning</p>
+        </div>
+        <div class="font-box">
+            <p class="code">Arial, sans-serif</p>
+            <p class="text f2">Fresh coffee every morning</p>
+        </div>
+        <div class="font-box">
+            <p class="code">"Courier New", monospace</p>
+            <p class="text f3">Fresh coffee every morning</p>
+        </div>
+        <div class="font-box">
+            <p class="code">Audiowide (Google Font)</p>
+            <p class="text f4">Fresh coffee every morning</p>
+        </div>
+    </div>
+
+    <h3>Font Style, Weight & Variant</h3>
+    <div class="font-demo">
+        <div class="p-normal">font-style: normal — Espresso</div>
+        <div class="p-italic">font-style: italic — Espresso</div>
+        <div class="p-bold">font-weight: bold — Espresso</div>
+        <div class="p-variant">font-variant: small-caps — Espresso</div>
+    </div>
+</div>
+
+<div class="section">
+    <h3>Part 2 — Our Menu</h3>
+    
+    <div class="menu-item">
+        <span class="menu-icon">☕</span>
+        <span class="menu-name">Cappuccino</span>
+        <span class="menu-price">4.50 ₼</span>
+    </div>
+    <div class="menu-item">
+        <span class="menu-icon">☕</span>
+        <span class="menu-name">Azerbaijani Tea</span>
+        <span class="menu-price">3.00 ₼</span>
+    </div>
+    <div class="menu-item">
+        <span class="menu-icon">🍰</span>
+        <span class="menu-name">Cheesecake</span>
+        <span class="menu-price">6.00 ₼</span>
+    </div>
+    <div class="menu-item">
+        <span class="menu-icon">🍦</span>
+        <span class="menu-name">Ice Cream</span>
+        <span class="menu-price">3.50 ₼</span>
+    </div>
+</div>
+
+<div class="section">
+    <h3>Part 3 — Contact Us</h3>
+
+    <div class="contact-list">
+        <div class="contact-item">
+            <span class="contact-icon">📍</span>
+            <span>28 Nizami Street, Baku</span>
+        </div>
+        <div class="contact-item">
+            <span class="contact-icon">📞</span>
+            <span>+994 12 555 12 12</span>
+        </div>
+        <div class="contact-item">
+            <span class="contact-icon">✉</span>
+            <span>hello@bakucoffee.az</span>
+        </div>
+        <div class="contact-item">
+            <span class="contact-icon">🕒</span>
+            <span>Every day 08:00 – 22:00</span>
+        </div>
+    </div>
+
+    <div class="social-icons">
+        <div class="social-btn">f</div>
+        <div class="social-btn">ig</div>
+        <div class="social-btn">tw</div>
+        <div class="social-btn">yt</div>
+    </div>
+</div>
+
+</body>
+</html>
